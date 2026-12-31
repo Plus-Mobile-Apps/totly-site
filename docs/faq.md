@@ -25,7 +25,7 @@ Yes. The **Last Activity** home screen widget, on iOS and Android, shows what wa
 Totly is free to download and use. Premium features may be added in the future, but everything is free today.
 
 ### What platforms is Totly available on?
-Totly is coming to iOS and Android.
+Totly is available on iOS and Android. [Download it](download.md) from the App Store or Google Play.
 
 ### Do I need an account?
 No. You can track your baby on a single device without signing in. Create an account when you want to back up your logs or share them with family.
